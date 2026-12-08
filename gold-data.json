@@ -1,17 +1,17 @@
 {
-  "gold_price_oz_usd": 3778.03,
-  "gold_price_gram_usd": 121.47,
-  "sovereign_value_ils": 2916.36,
-  "sovereign_value_usd": 889.13,
+  "gold_price_oz_usd": 3770.15,
+  "gold_price_gram_usd": 121.21,
+  "sovereign_value_ils": 2928.02,
+  "sovereign_value_usd": 887.28,
   "sovereign_gold_grams": 7.32,
   "silver_price_oz_usd": 45.32,
   "silver_price_gram_usd": 1.46,
-  "half_shekel_9g_ils": 43.01,
+  "half_shekel_9g_ils": 43.28,
   "half_shekel_9g_usd": 13.11,
-  "half_shekel_96g_ils": 45.88,
+  "half_shekel_96g_ils": 46.16,
   "half_shekel_96g_usd": 13.99,
-  "usd_ils_rate": 3.28,
-  "last_updated": "2026-12-07 20:38:28",
-  "last_updated_hebrew": "07.12.2026, 20:38",
-  "last_updated_timestamp": 1796675908
+  "usd_ils_rate": 3.3,
+  "last_updated": "2026-12-08 19:24:28",
+  "last_updated_hebrew": "08.12.2026, 19:24",
+  "last_updated_timestamp": 1796757868
 }
